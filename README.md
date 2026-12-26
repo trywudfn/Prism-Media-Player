@@ -29,11 +29,6 @@ The following screenshots show the actual native client of version 0.2.2, captur
   <br><em>Compact native controls</em>
 </p>
 
-<p align="center">
-  <img src="docs/screenshots/Prism-0.2.2-render-music.png" alt="Native music player with synthetic geometric cover art" width="780">
-  <br><em>Music playback with synthetic test artwork</em>
-</p>
-
 ## Download
 
 | | Requirement |
