@@ -7,9 +7,9 @@
 <p align="center">
   <a href="https://github.com/trywudfn/Prism-Media-Player/releases/latest">Download latest release</a>
   &nbsp;·&nbsp;
-  <a href="CHANGELOG.md">Changelog</a>
+  <a href="docs/CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;
-  <a href="CONTRIBUTING.md">Contributing</a>
+  <a href="docs/CONTRIBUTING.md">Contributing</a>
   &nbsp;·&nbsp;
   <a href="LICENSE">GPL-3.0</a>
 </p>
@@ -92,12 +92,12 @@ The executable is created at `target\release\prism-player.exe`. If dependencies 
 cargo build --release --locked --offline
 ```
 
-`build.rs` links the original Windows icon, version information and manifest using the installed SDK resource compiler. Run `cargo test --locked -- --test-threads=1` for standard tests. The repository also contains native Windows test scripts and synthetic fixture generators in [scripts/](scripts/). See [Contributing](CONTRIBUTING.md) and the [build guide](docs/BUILD.md) for reproduction guidance.
+`build.rs` links the original Windows icon, version information and manifest using the installed SDK resource compiler. Run `cargo test --locked -- --test-threads=1` for standard tests. The repository also contains native Windows test scripts and synthetic fixture generators in [scripts/](scripts/). See [Contributing](docs/CONTRIBUTING.md) and the [build guide](docs/BUILD.md) for reproduction guidance.
 
 For more help, see the [User guide](docs/USER-GUIDE.md).
 
 ## License
 
-Prism is released under the [GNU General Public License, version 3](LICENSE). VideoLAN's LibVLC is a separately installed third-party playback dependency and retains its own licensing. See [third-party notices and exact dependency source links](THIRD-PARTY-NOTICES.md). See [LibVLC documentation](https://videolan.videolan.me/vlc-3.0/) for the playback interface.
+Prism is released under the [GNU General Public License, version 3](LICENSE). VideoLAN's LibVLC is a separately installed third-party playback dependency and retains its own licensing. See [third-party notices and exact dependency source links](licenses/THIRD-PARTY-NOTICES.md). See [LibVLC documentation](https://videolan.videolan.me/vlc-3.0/) for the playback interface.
 
 Prism is an independent media player; it is not affiliated with VideoLAN.

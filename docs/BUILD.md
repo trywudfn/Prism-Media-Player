@@ -20,7 +20,7 @@ cargo build --release --locked
 Remove-Item Env:CARGO_ENCODED_RUSTFLAGS
 ```
 
-The output is `target\release\prism-player.exe`. Source matching the release is available at its Git tag and in GitHub's automatic source archives. Exact dependency source versions and checksums are recorded in [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md) and [Cargo.lock](../Cargo.lock). Builds on different computers/toolchains may not be byte-for-byte identical.
+The output is `target\release\prism-player.exe`. Source matching the release is available at its Git tag and in GitHub's automatic source archives. Exact dependency source versions and checksums are recorded in [THIRD-PARTY-NOTICES.md](../licenses/THIRD-PARTY-NOTICES.md) and [Cargo.lock](../Cargo.lock). Builds on different computers/toolchains may not be byte-for-byte identical.
 
 For native tests, keep actual media and preferences separate. Generate a fresh synthetic fixture directory and run the test suites from the repository root:
 

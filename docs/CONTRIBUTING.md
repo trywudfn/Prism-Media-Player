@@ -24,7 +24,7 @@ Add `--offline` once the Rust dependencies are cached. The built executable is `
 - Prefer small, reviewable Rust changes with a focused regression test.
 - Format the affected source with `cargo fmt` and check for compiler warnings.
 - Test UI changes through the native Windows controls, including narrow windows, keyboard focus and the ordinary playback path.
-- Use only files you own or original synthetic media. The [scripts/](scripts/) directory includes fixture generators, native interface and playback tests, and an executable branding verifier. For example:
+- Use only files you own or original synthetic media. The [scripts/](../scripts/) directory includes fixture generators, native interface and playback tests, and an executable branding verifier. For example:
 
 ```powershell
 .\scripts\Test-PrismPlayer.ps1 -Executable .\target\release\prism-player.exe
@@ -48,4 +48,4 @@ Remove personal file paths, names, private media, account details and other sens
 
 Keep Prism local-first. Avoid introducing hidden networking, remote media imports, account or telemetry dependencies, or unbounded background scans. Preserve the existing native interface and keep third-party dependencies clearly documented. Do not add media you do not own or have permission to share.
 
-Contributions to Prism are distributed under the repository's [GPL-3.0 license](LICENSE). Separately licensed dependencies retain their original terms.
+Contributions to Prism are distributed under the repository's [GPL-3.0 license](../LICENSE). Separately licensed dependencies retain their original terms.

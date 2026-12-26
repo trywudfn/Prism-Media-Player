@@ -118,4 +118,4 @@ Prism has no account requirement, built-in analytics or media catalog. It disabl
 | Media resumes unexpectedly | Disable resume or use **Clear saved resume positions**. |
 | Thumbnail unavailable | Some formats cannot produce a local preview; the main file may still play normally. |
 
-For a reproducible bug, use [GitHub Issues](https://github.com/trywudfn/Prism-Media-Player/issues). Include the Prism and VLC versions, Windows version, steps, and the behavior you expected. For security concerns, follow the [security policy](../SECURITY.md). Do not attach private files, copyrighted media, personal paths, or secrets.
+For a reproducible bug, use [GitHub Issues](https://github.com/trywudfn/Prism-Media-Player/issues). Include the Prism and VLC versions, Windows version, steps, and the behavior you expected. For security concerns, follow the [security policy](SECURITY.md). Do not attach private files, copyrighted media, personal paths, or secrets.
